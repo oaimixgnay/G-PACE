@@ -1,18 +1,39 @@
 # G-PACE
 
-Phenology-Supervised Genomic Prediction of Maize Yield and Within-Environment Genotype Selection across Multi-Environment Trials
+**Phenology-Supervised Genomic Prediction of Maize Yield and Within-Environment Genotype Selection across Multi-Environment Trials**
 
-This archive contains the complete analysis repository (code v0.2.3) in [code](code/README.md) and the processed NG and G2F data (data-v1.1) in [processed](processed/README.md).
+## Overview
 
-## Verify the supplied results
+G-PACE integrates genomic information and daily environmental
+variables with historical phenological supervision to predict
+maize yield and support within-environment genotype selection
+across multi-environment trials.
 
-Run from this directory on Linux or WSL with Python 3.10 or newer in an isolated environment.
+The framework predicts 11 stage-specific environmental
+exposures without requiring observed phenology for target
+genotypes.
 
-```bash
-(cd processed && sha256sum -c SHA256SUMS.txt)
-cd code
-python -m pip install -e .
-bash workflows/verify_manuscript.sh --processed "$(cd ../processed && pwd)"
-```
+## Download
 
-The checks use archived predictions and summary statistics. See [analysis details](code/docs/STAGE_CONTROLS.md) for the inputs needed to refit the models. Original raw datasets, trained weights and full cross-fitting caches are not distributed.
+The complete analysis code and processed datasets are
+available in a single archive.
+
+**[Download G-PACE.zip](https://github.com/oaimixgnay/G-PACE/releases/download/data-v1.1/G-PACE.zip)**
+
+## Contents
+
+- Model implementation and training workflows
+- Processed NG and G2F datasets
+- Cross-validation and external evaluation partitions
+- Benchmark comparisons and sensitivity analyses
+- Genotype selection and genetic analyses
+- Archived predictions and statistical verification
+
+## Reproducibility
+
+Download and extract G-PACE.zip. Follow the instructions
+in the included README.md to install the required
+dependencies and verify the reported results.
+
+Original datasets are available from their respective
+public sources under the applicable access terms.
