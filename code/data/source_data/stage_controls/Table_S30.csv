@@ -1,0 +1,19 @@
+Variable,Nonmissing records,Genotypes identical across four environments,Environment pair,Jointly observed entries,Unequal observed entries,Different missingness indicators
+grain.yield,224,0,,,,
+Tnight.Early,224,56,,,,
+Tnight.Flo,224,56,,,,
+Tnight.Fill,224,56,,,,
+Ri.Early,224,56,,,,
+Ri.Flo,224,56,,,,
+Ri.Fill,224,56,,,,
+Psi.Flo,224,56,,,,
+Psi.Fill,224,56,,,,
+Tmax.Early,224,56,,,,
+Tmax.Flo,224,56,,,,
+Tmax.Fill,224,56,,,,
+Daily inputs,,,Ber14W / Blo14R,2134,2053,166
+Daily inputs,,,Ber14W / Blo14W,2134,2053,166
+Daily inputs,,,Ber14W / Sat14W,2213,2154,87
+Daily inputs,,,Blo14R / Blo14W,2134,134,0
+Daily inputs,,,Blo14R / Sat14W,2134,2053,79
+Daily inputs,,,Blo14W / Sat14W,2134,2053,79

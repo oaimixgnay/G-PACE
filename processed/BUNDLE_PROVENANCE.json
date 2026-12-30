@@ -1,0 +1,6 @@
+{
+  "source_archive": "G_PACE_GitHub_organized_20261020.zip",
+  "archive_sha256": "3f2b089e7e91007dbea8256f2643df70a41f935209d239b3cc5dac3e6a0cd687",
+  "purpose": "Frozen manuscript workflow for fresh NG timing and processed NG/G2F export. No model training has been run in this environment.",
+  "reference_predictions": "Archived manuscript predictions; separate from the timing rerun."
+}

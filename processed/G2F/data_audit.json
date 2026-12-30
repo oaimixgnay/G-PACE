@@ -1,0 +1,28 @@
+{
+  "training_plot_records": 129057,
+  "training_plot_records_without_planting_date_excluded": 44903,
+  "training_gxe_means": 78139,
+  "external_2024_labeled_records": 9486,
+  "training_environment_count": 222,
+  "external_2024_environment_count": 22,
+  "external_2024_submission_pairs_without_label": 571,
+  "training_environments_without_weather_excluded": [
+    "TXH2_2015",
+    "TXH2_2016",
+    "TXH2_2017"
+  ],
+  "training_rows_without_complete_stage_exposure_excluded": 6624,
+  "training_rows_without_hybrid_genotype_excluded": 888,
+  "genotype_missing_calls_imputed": 455228,
+  "genotype_count": 5899,
+  "marker_count": 2425,
+  "environment_count": 244,
+  "sequence_shape": [
+    100,
+    10
+  ],
+  "sequence_length_requested": 100,
+  "sequence_length_min": 100,
+  "sequence_length_max": 100,
+  "stage_label_definition": "early=planting-to-pollen; flowering=pollen-3-to-silk+3; filling=silk+4-to-silk+53"
+}

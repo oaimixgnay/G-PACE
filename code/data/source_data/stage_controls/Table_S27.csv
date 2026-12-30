@@ -1,0 +1,49 @@
+Scenario,Control,Metric,Environments,Mean difference,95% CI lower,95% CI upper
+G2F 2024,No-stage,Within-environment PCC,22,-0.00058,-0.006387,0.00424
+G2F 2024,No-stage,Top-10% gain,22,0.06082,-0.010367,0.135717
+G2F 2024,No-stage,Top-10% recall,22,0.020725,0.001779,0.041228
+G2F 2024,No-stage,Top-20% gain,22,0.035438,-0.007618,0.081924
+G2F 2024,PCA-11,Within-environment PCC,22,0.004275,-0.004074,0.011733
+G2F 2024,PCA-11,Top-10% gain,22,0.064876,-0.000889,0.135266
+G2F 2024,PCA-11,Top-10% recall,22,0.003637,-0.014767,0.020518
+G2F 2024,PCA-11,Top-20% gain,22,0.027127,-0.019803,0.076348
+CV0,No-stage,Within-environment PCC,25,0.004865,-0.001393,0.01144
+CV0,No-stage,Top-10% gain,25,0.002928,-0.015625,0.022384
+CV0,No-stage,Top-10% recall,25,-0.000867,-0.014333,0.012935
+CV0,No-stage,Top-20% gain,25,0.001435,-0.019034,0.022618
+CV0,PCA-11,Within-environment PCC,25,0.00272,-0.003928,0.009579
+CV0,PCA-11,Top-10% gain,25,0.007896,-0.016169,0.033823
+CV0,PCA-11,Top-10% recall,25,0.002267,-0.015735,0.020933
+CV0,PCA-11,Top-20% gain,25,-0.0128,-0.029984,0.00577
+CV00,No-stage,Within-environment PCC,25,0.000774,-0.006825,0.008747
+CV00,No-stage,Top-10% gain,25,-0.072033,-0.155348,0.001375
+CV00,No-stage,Top-10% recall,25,-0.022667,-0.056,0.005333
+CV00,No-stage,Top-20% gain,25,0.016007,-0.026658,0.060953
+CV00,PCA-11,Within-environment PCC,25,0.000825,-0.007673,0.011032
+CV00,PCA-11,Top-10% gain,25,-0.059834,-0.125816,0.006394
+CV00,PCA-11,Top-10% recall,25,-0.013333,-0.045333,0.017333
+CV00,PCA-11,Top-20% gain,25,0.008997,-0.039551,0.057325
+CV1,No-stage,Within-environment PCC,25,-0.00098,-0.004981,0.00278
+CV1,No-stage,Top-10% gain,25,-0.014294,-0.043457,0.011005
+CV1,No-stage,Top-10% recall,25,-0.01081,-0.024493,0.002334
+CV1,No-stage,Top-20% gain,25,0.007828,-0.011889,0.026438
+CV1,PCA-11,Within-environment PCC,25,-0.002497,-0.007074,0.001536
+CV1,PCA-11,Top-10% gain,25,-0.000523,-0.023019,0.02255
+CV1,PCA-11,Top-10% recall,25,-0.004746,-0.018175,0.009461
+CV1,PCA-11,Top-20% gain,25,2.2e-05,-0.013805,0.013277
+External G–NE,No-stage,Within-environment PCC,12,0.014976,-0.004563,0.035225
+External G–NE,No-stage,Top-10% gain,12,-0.077994,-0.205332,0.031208
+External G–NE,No-stage,Top-10% recall,12,0,-0.0625,0.0625
+External G–NE,No-stage,Top-20% gain,12,0.033564,0.003509,0.080451
+External G–NE,PCA-11,Within-environment PCC,12,0.021646,0.003801,0.041281
+External G–NE,PCA-11,Top-10% gain,12,0.027572,-0.077537,0.157412
+External G–NE,PCA-11,Top-10% recall,12,0,-0.083333,0.083333
+External G–NE,PCA-11,Top-20% gain,12,-0.013478,-0.036877,0.004307
+External NG–NE,No-stage,Within-environment PCC,4,-0.006542,-0.017861,0.004778
+External NG–NE,No-stage,Top-10% gain,4,0.0085,0,0.0255
+External NG–NE,No-stage,Top-10% recall,4,0,0,0
+External NG–NE,No-stage,Top-20% gain,4,0.035146,-0.048792,0.119083
+External NG–NE,PCA-11,Within-environment PCC,4,-0.021902,-0.045395,0.003855
+External NG–NE,PCA-11,Top-10% gain,4,0,0,0
+External NG–NE,PCA-11,Top-10% recall,4,0,0,0
+External NG–NE,PCA-11,Top-20% gain,4,0.041208,-0.049208,0.131625

@@ -1,0 +1,31 @@
+Test family,Scenario,Model vs. No-stage,Descriptor,Environments,Spearman ρ,Permutation P,BH q
+Initial (18),CV0,G-PACE,anthesis_sd,25,0.035384615385,0.8617,0.9221
+Initial (18),CV0,G-PACE,silking_sd,25,0.513846153846,0.0089,0.0882
+Initial (18),CV1,G-PACE,anthesis_sd,25,0.363846153846,0.0753,0.2259
+Initial (18),CV1,G-PACE,silking_sd,25,0.506153846154,0.0106,0.0882
+Initial (18),CV00,G-PACE,anthesis_sd,25,0.075384615385,0.7207,0.86484
+Initial (18),CV00,G-PACE,silking_sd,25,0.491538461538,0.0147,0.0882
+Initial (18),G2F,G-PACE,T2M_MAX_sd,22,-0.472316459561,0.0241,0.10845
+Initial (18),G2F,G-PACE,GWETROOT_sd,22,-0.271186483958,0.2155,0.431
+Initial (18),G2F,G-PACE,VPD_KPA_sd,22,-0.329943555483,0.1374,0.353314285714
+Initial (18),G2F,G-PACE,predicted_Z_spread,22,-0.297571993224,0.1771,0.398475
+Initial (18),G2F,Centered,T2M_MAX_sd,22,0.023163845505,0.9221,0.9221
+Initial (18),G2F,Centered,GWETROOT_sd,22,0.416384247244,0.054,0.1944
+Initial (18),G2F,Centered,VPD_KPA_sd,22,0.173446355365,0.4371,0.605215384615
+Initial (18),G2F,Centered,predicted_Z_spread,22,0.258046301525,0.2505,0.431018181818
+Initial (18),G2F,Residual,T2M_MAX_sd,22,0.024293789188,0.9139,0.9221
+Initial (18),G2F,Residual,GWETROOT_sd,22,0.248022638454,0.2634,0.431018181818
+Initial (18),G2F,Residual,VPD_KPA_sd,22,0.083050860712,0.7131,0.86484
+Initial (18),G2F,Residual,predicted_Z_spread,22,0.199322416714,0.3764,0.5646
+NG follow-up (12),CV0,Centered,anthesis_sd,25,0.483846153846,0.0165,0.099
+NG follow-up (12),CV0,Centered,silking_sd,25,0.375384615385,0.0636,0.1908
+NG follow-up (12),CV0,Fixed panel (32),anthesis_sd,25,0.513076923077,0.0106,0.099
+NG follow-up (12),CV0,Fixed panel (32),silking_sd,25,0.239230769231,0.2489,0.59736
+NG follow-up (12),CV00,Centered,anthesis_sd,25,0.093846153846,0.6563,0.78756
+NG follow-up (12),CV00,Centered,silking_sd,25,-0.048461538462,0.8153,0.8704
+NG follow-up (12),CV00,Fixed panel (32),anthesis_sd,25,0.033846153846,0.8704,0.8704
+NG follow-up (12),CV00,Fixed panel (32),silking_sd,25,-0.105384615385,0.612,0.78756
+NG follow-up (12),CV1,Centered,anthesis_sd,25,0.412307692308,0.0428,0.1712
+NG follow-up (12),CV1,Centered,silking_sd,25,0.18,0.3894,0.668057142857
+NG follow-up (12),CV1,Fixed panel (32),anthesis_sd,25,0.13,0.533,0.78756
+NG follow-up (12),CV1,Fixed panel (32),silking_sd,25,-0.177692307692,0.3897,0.668057142857

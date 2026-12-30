@@ -1,0 +1,27 @@
+{
+  "duplicate_yield_rows_removed": 1,
+  "duplicate_exposure_rows_removed": 0,
+  "prediction_target": "grain.yield",
+  "target_rows_with_missing_value_excluded": 1,
+  "yield_rows_with_missing_target_excluded": 1,
+  "record_counts": {
+    "cross_validation": 6150,
+    "external_known_genotype": 383,
+    "external_new_genotype": 224
+  },
+  "expected_cross_validation_records": 6150,
+  "available_cross_validation_records": 6150,
+  "complete_cross_validation_target_required": true,
+  "genotype_count": 302,
+  "known_genotype_count": 246,
+  "new_genotype_count": 56,
+  "environment_count": 37,
+  "marker_count": 41722,
+  "sequence_shape": [
+    100,
+    23
+  ],
+  "sequence_length_requested": 100,
+  "sequence_length_min": 100,
+  "sequence_length_max": 100
+}

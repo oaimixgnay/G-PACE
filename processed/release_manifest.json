@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "datasets": [
+    "ng",
+    "g2f"
+  ],
+  "sequence_length": 100,
+  "raw_files_included": false,
+  "contains_trained_models_or_full_crossfit_caches": false,
+  "reference_predictions": "Archived manuscript predictions, not outputs from the new timing run.",
+  "version": "data-v1.1"
+}
